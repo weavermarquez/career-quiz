@@ -1,0 +1,4 @@
+#+title: Career Quiz
+
+Run ~bd onboard~
+/var/home/kwalerie/Documents/org/30-fractal/bootcamp-monorepo/advice
